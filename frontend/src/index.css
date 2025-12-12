@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background:#f6f8fb; margin:0; padding:20px; }
+.container { max-width:900px; margin:20px auto; background:white; padding:20px; border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+h1 { margin-top:0; }
+.upload-form { display:flex; gap:10px; align-items:center; margin-bottom:16px; }
+.upload-form input[type=file] { border:1px solid #ddd; padding:8px; border-radius:4px; }
+.upload-form button { padding:8px 12px; cursor:pointer; }
+.message { margin:10px 0; padding:10px; border-radius:4px; position:relative; }
+.message.info { background:#eef6ff; color:#084298; }
+.message.success { background:#e6ffed; color:#0a6f2c; }
+.message.error { background:#ffecec; color:#8b0000; }
+.message .close { position:absolute; top:6px; right:8px; border:none; background:transparent; cursor:pointer; font-size:16px; }
+.file-table { width:100%; border-collapse:collapse; margin-top:10px; }
+.file-table th, .file-table td { text-align:left; padding:8px; border-bottom:1px solid #eee; }
+.file-table th { background:#fafafa; }
+.file-table button { margin-right:8px; padding:6px 10px; cursor:pointer; }
+button.danger { background:#ffebe8; border:1px solid #f1a1a1; }
+.empty { padding:16px; color:#666; }
+.list-header { display:flex; justify-content:space-between; align-items:center; }
